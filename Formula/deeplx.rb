@@ -1,14 +1,14 @@
 class Deeplx < Formula
   desc "DeepLX is a permanently free DeepL API client written in Golang."
   homepage "https://github.com/OwO-Network/DLX"
-  version "1.3.1"
+  version "1.3.2"
 
   if Hardware::CPU.arm?
     url "https://github.com/OwO-Network/DLX/releases/download/v#{version}/deeplx_darwin_arm64"
-    sha256 "e57b4398ecf3c54df55aca0cbe559e561b07ecbd106850ec98b977f0ef9f0a14"
+    sha256 "3fc05ec5c55a3897f6099ad2c1b3d693199f78979eda4f361a07c429136fcd8f"
   else
     url "https://github.com/OwO-Network/DLX/releases/download/v#{version}/deeplx_darwin_amd64"
-    sha256 "7d815976de19a49d307ba6b304f872586acd2d4de663d58f61eb3dd56a88cfaf"
+    sha256 "f71cb1cfb3b18cb1600bb7a6edcc73a66ab25efbea2335b73f77941db45b6892"
   end
 
   def install
