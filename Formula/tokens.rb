@@ -1,28 +1,28 @@
 class Tokens < Formula
   desc "Track and compete on AI coding-assistant token usage"
   homepage "https://tokens.ci"
-  version "27.4.3"
+  version "27.4.4"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/missuo/tokens/releases/download/v#{version}/tokens-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "6c7b1c065884c368987dbc7b844a38b548562fbe67a7ec134ff910e9eebb7dd1"
+      sha256 "56d826e0f7ac60e20aff4574dec790bb1d4c4f0830b945105b90d3aca0cb0b77"
     end
     on_intel do
       url "https://github.com/missuo/tokens/releases/download/v#{version}/tokens-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "2985c0a22eb3a93c4b4a96c4637e661b33693d26d76959e451d0b0da21412945"
+      sha256 "234f0bbda529fae506e30755ad5b3da78d2682f9fd5784daca9f7abe0c4efb47"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/missuo/tokens/releases/download/v#{version}/tokens-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5053993a8c1f4a57f3bb69f9bde9f5aca3553972f742bd86a9cbc9a4cfbf5a6c"
+      sha256 "b316998efe0159fca5c9efaded2603593ac8ea9d431585e3c100a3f2c4f9bae7"
     end
     on_intel do
       url "https://github.com/missuo/tokens/releases/download/v#{version}/tokens-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "945243dc2d4787a13a0e325b00c3cd5ee2c9f32334f55e597208e6cb656617a6"
+      sha256 "d773a9e3631aa957ffe988aff9cbe5aaaa9aaf82326c93f8e2925eef13e74ab3"
     end
   end
 
