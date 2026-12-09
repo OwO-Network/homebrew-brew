@@ -1,6 +1,6 @@
 cask "tamio" do
-  version "0.3.2"
-  sha256 "0e78dfad7f3b5344467624188b9e232dfbd7008f7f29cf5f365eddb4022c342c"
+  version "0.3.3"
+  sha256 "b804768d600235236029d19c0cf315b2167d94d1c673f71cca14eb84cc24e3ac"
 
   url "https://github.com/missuo/tamio/releases/download/v#{version}/Tamio-#{version}.dmg"
   name "Tamio"
