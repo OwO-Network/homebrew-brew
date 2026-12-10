@@ -1,6 +1,6 @@
 cask "agyx" do
-  version "0.1.0"
-  sha256 "1efb943d46ac5892a6de676fdbe0957c20da9faceb16ec87f3664163d580b302"
+  version "0.1.1"
+  sha256 "8367ae67d6c1d1fcff7812bbe300d1d6090e4e1ccee896ca7245fe6211d76820"
 
   url "https://github.com/missuo/agyx/releases/download/v#{version}/Agyx-#{version}.zip"
   name "Agyx"
