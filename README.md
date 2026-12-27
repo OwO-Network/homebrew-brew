@@ -57,7 +57,6 @@ below.
 | [rdap](https://github.com/xtomcom/rdap) | A command-line RDAP client for querying domain, IP, and ASN information | `brew install owo-network/brew/rdap` |
 | [speedtest-rust](https://github.com/missuo/speedtest-rust) | Speedtest CLI powered by Apple CDN, written in Rust | `brew install owo-network/brew/speedtest-rust` |
 | [tokens](https://tokens.ci) | Track and compete on AI coding-assistant token usage | `brew install owo-network/brew/tokens` |
-| [us-visa](https://github.com/missuo/USVisaWaitTimes) | A tool for checking US visa wait times | `brew install owo-network/brew/us-visa` |
 | [xdl-cli](https://github.com/missuo/xdl) | The XDL CLI alone, with `xdl serve` as a background service (macOS and Linux) | `brew install owo-network/brew/xdl-cli` |
 | [xpost](https://github.com/missuo/xpost) | A command-line tool and HTTP API for posting to X (Twitter) | `brew install owo-network/brew/xpost` |
 
