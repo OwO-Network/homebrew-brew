@@ -1,15 +1,15 @@
 class SpeedtestRust < Formula
   desc "Speedtest CLI powered by Apple CDN, written in Rust"
   homepage "https://github.com/missuo/speedtest-rust"
-  version "1.0.5"
+  version "1.0.6"
   if Hardware::CPU.arm?
     url "https://github.com/missuo/speedtest-rust/releases/download/v#{version}/speedtest-darwin-arm64"
-    sha256 "ac526f62615941920f73ff6db5b1507c18dbc278bd05aeb7891647bff136adae"
+    sha256 "f1330de9ff04efc4d44cdc3f6806f7b43f4cf459227219c87b8bc321b265ade0"
   else
     url "https://github.com/missuo/speedtest-rust/releases/download/v#{version}/speedtest-darwin-amd64"
-    sha256 "7ec10a748ee80030daad77ad83f0a7752f20d0c0c25c4da210083a270bf1145d"
+    sha256 "496012ab916f8d016715b0a31bfa632e9329c4c1456b954032ee4d7195bb05eb"
   end
-  license "MIT"
+  license "GPL-3.0-or-later"
 
   def install
     if Hardware::CPU.arm?
